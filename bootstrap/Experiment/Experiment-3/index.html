@@ -1,78 +1,134 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FitLife | Mobile-First Design</title>
-    <!-- Tailwind CSS via CDN -->
+    <title>FitLife | Responsive Fitness Website</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
+
 <body class="bg-gray-50 font-sans text-gray-900">
 
-    <!-- Header Section -->
     <header class="bg-white shadow-md p-4 sticky top-0 z-50">
-        <nav class="flex flex-col md:flex-row justify-between items-center max-w-6xl mx-auto">
-            <div class="text-2xl font-extrabold text-blue-600 tracking-tight">
-                FitLife
-            </div>
-            <ul class="flex flex-col md:flex-row gap-4 mt-4 md:mt-0 text-center font-medium">
-                <li><a href="#" class="hover:text-blue-500 transition">Home</a></li>
-                <li><a href="#" class="hover:text-blue-500 transition">Programs</a></li>
-                <li><a href="#" class="hover:text-blue-500 transition">Trainers</a></li>
-                <li><a href="#" class="hover:text-blue-500 transition">Contact</a></li>
+        <nav class="flex justify-between items-center max-w-6xl mx-auto">
+            <div class="text-2xl font-extrabold text-blue-600">FitLife</div>
+
+            <button id="menuBtn" class="md:hidden text-2xl" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul id="navMenu" class="hidden md:flex flex-col md:flex-row gap-4 absolute md:static top-16 left-0 w-full md:w-auto bg-white p-4 md:p-0 shadow md:shadow-none">
+                <li><a href="#home" class="hover:text-blue-500">Home</a></li>
+                <li><a href="#programs" class="hover:text-blue-500">Programs</a></li>
+                <li><a href="#trainers" class="hover:text-blue-500">Trainers</a></li>
+                <li><a href="#contact" class="hover:text-blue-500">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Hero Section (Section-1) -->
-    <section class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-20 px-6 text-center">
-        <div class="max-w-4xl mx-auto">
-            <h1 class="text-4xl md:text-6xl font-bold mb-6">Transform Your Body, Transform Your Life</h1>
-            <p class="text-lg md:text-xl mb-8 opacity-90">Expert-led training programs designed to help you reach your peak physical potential.</p>
-            <button class="bg-white text-blue-600 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition duration-300">
-                Join Now
-            </button>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="max-w-6xl mx-auto py-16 px-6">
-        <h2 class="text-3xl font-bold text-center mb-12">Our Services</h2>
-        
-        <!-- Responsive Grid: 1 col (Mobile), 2 cols (MD), 3 cols (LG) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            
-            <!-- Card 1 -->
-            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
-                <div class="text-blue-500 text-4xl mb-4">🏋️</div>
-                <h3 class="text-xl font-bold mb-2">Weight Training</h3>
-                <p class="text-gray-600">Build strength and muscle mass with our personalized lifting routines.</p>
+    <main>
+        <section id="home" class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-20 px-6 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                    Welcome to FitLife
+                </h1>
+                <p class="text-lg md:text-xl mb-8">
+                    Discover fitness programs, expert guidance and healthy lifestyle learning.
+                </p>
+                <a href="#programs" class="inline-block bg-white text-blue-600 font-bold py-3 px-8 rounded-full shadow hover:bg-gray-100">
+                    Explore Programs
+                </a>
             </div>
+        </section>
 
-            <!-- Card 2 -->
-            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
-                <div class="text-blue-500 text-4xl mb-4">🧘</div>
-                <h3 class="text-xl font-bold mb-2">Yoga Classes</h3>
-                <p class="text-gray-600">Improve flexibility and mental clarity through guided flow sessions.</p>
+        <section id="programs" class="max-w-6xl mx-auto py-16 px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Our Programs</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <article class="bg-white p-8 rounded-xl shadow-sm border hover:shadow-lg transition">
+                    <div class="text-blue-500 text-4xl mb-4">🏋️</div>
+                    <h3 class="text-xl font-bold mb-2">Strength Training</h3>
+                    <p class="text-gray-600">Learn about strength training and exercise fundamentals.</p>
+                </article>
+
+                <article class="bg-white p-8 rounded-xl shadow-sm border hover:shadow-lg transition">
+                    <div class="text-blue-500 text-4xl mb-4">🧘</div>
+                    <h3 class="text-xl font-bold mb-2">Yoga Classes</h3>
+                    <p class="text-gray-600">Explore yoga, flexibility and relaxation techniques.</p>
+                </article>
+
+                <article class="bg-white p-8 rounded-xl shadow-sm border hover:shadow-lg transition">
+                    <div class="text-blue-500 text-4xl mb-4">🥗</div>
+                    <h3 class="text-xl font-bold mb-2">Nutrition Education</h3>
+                    <p class="text-gray-600">Understand balanced nutrition and healthy food habits.</p>
+                </article>
+
             </div>
+        </section>
 
-            <!-- Card 3 -->
-            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
-                <div class="text-blue-500 text-4xl mb-4">🥗</div>
-                <h3 class="text-xl font-bold mb-2">Diet Plans</h3>
-                <p class="text-gray-600">Customized nutrition guides tailored to your specific fitness goals.</p>
+        <section id="trainers" class="bg-blue-50 py-14 px-6 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl font-bold mb-4">Expert Guidance</h2>
+                <p class="text-gray-600">Learn through structured programs and educational fitness resources.</p>
             </div>
+        </section>
 
-        </div>
-    </section>
+        <section id="contact" class="max-w-2xl mx-auto py-16 px-6">
+            <h2 class="text-3xl font-bold text-center mb-8">Contact Us</h2>
 
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-gray-400 py-10 px-6 text-center">
-        <div class="max-w-6xl mx-auto">
-            <p class="mb-2">Contact: support@fitlife.com | +1 (555) 000-FIT</p>
-            <p class="text-sm">&copy; 2026 FitLife Fitness Training. All rights reserved.</p>
-        </div>
+            <form id="contactForm" class="bg-white p-6 rounded-xl shadow space-y-4">
+                <div>
+                    <label for="name" class="block font-medium mb-1">Your Name</label>
+                    <input id="name" type="text" required class="w-full border rounded-lg p-3">
+                </div>
+
+                <div>
+                    <label for="email" class="block font-medium mb-1">Email Address</label>
+                    <input id="email" type="email" required class="w-full border rounded-lg p-3">
+                </div>
+
+                <div>
+                    <label for="message" class="block font-medium mb-1">Message</label>
+                    <textarea id="message" rows="4" required class="w-full border rounded-lg p-3"></textarea>
+                </div>
+
+                <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+                    Send Message
+                </button>
+
+                <p id="formMessage" class="text-green-600 font-medium" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-8 px-6 text-center">
+        <p class="mb-2">Contact: support@fitlife.com</p>
+        <p class="text-sm">&copy; 2026 FitLife. All rights reserved.</p>
     </footer>
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const navMenu = document.getElementById("navMenu");
+
+        menuBtn.addEventListener("click", function () {
+            navMenu.classList.toggle("hidden");
+        });
+
+        document.querySelectorAll("#navMenu a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                navMenu.classList.add("hidden");
+            });
+        });
+
+        document.getElementById("contactForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+            document.getElementById("formMessage").textContent =
+                "Thank you! Your demo message has been submitted.";
+            this.reset();
+        });
+    </script>
 
 </body>
 </html>
